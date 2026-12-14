@@ -63,7 +63,7 @@ msgstr "N0zoM1z0 · 2026年10月10日"
 #: website/public/examples/dino-lab/index.html:534
 #: website/public/faq/index.html:801
 #: website/public/first-investigation/index.html:596
-#: website/public/get-started/index.html:1953
+#: website/public/get-started/index.html:1959
 #: website/public/guides/browser/index.html:569
 #: website/public/guides/ghidra-ida-ai-agent/index.html:482
 #: website/public/guides/index.html:392
@@ -2819,13 +2819,13 @@ msgstr "ターミナル"
 #: website/public/get-started/index.html:1382
 #: website/public/get-started/index.html:1408
 #: website/public/get-started/index.html:1425
-#: website/public/get-started/index.html:1668
-#: website/public/get-started/index.html:1727
-#: website/public/get-started/index.html:1746
-#: website/public/get-started/index.html:1770
-#: website/public/get-started/index.html:1816
-#: website/public/get-started/index.html:1846
-#: website/public/get-started/index.html:1868
+#: website/public/get-started/index.html:1674
+#: website/public/get-started/index.html:1733
+#: website/public/get-started/index.html:1752
+#: website/public/get-started/index.html:1776
+#: website/public/get-started/index.html:1822
+#: website/public/get-started/index.html:1852
+#: website/public/get-started/index.html:1874
 msgctxt "page:get-started/index.html"
 msgid "Copy"
 msgstr "コピー"
@@ -3038,26 +3038,26 @@ msgid ""
 msgstr "{ph0}どのOSでも：{ph1}フォルダーをターミナルウィンドウにドラッグすると、パスが表示されます。"
 
 #: website/public/get-started/index.html:1073
-#: website/public/get-started/index.html:1839
+#: website/public/get-started/index.html:1845
 msgctxt "page:get-started/index.html"
 msgid "In a terminal, put quotes around a path that contains spaces."
 msgstr "ターミナルでは、スペースを含むパスを引用符で囲みます。"
 
-#: website/public/get-started/index.html:1661
+#: website/public/get-started/index.html:1667
 msgctxt "page:get-started/index.html"
 msgid ""
 "Analyze a JavaScript or Electron application folder or ASAR archive without "
 "running the app:"
 msgstr "アプリを実行せずに、JavaScriptまたはElectronのアプリケーションフォルダーやASARアーカイブを解析します："
 
-#: website/public/get-started/index.html:1667
+#: website/public/get-started/index.html:1673
 msgctxt "page:get-started/index.html"
 msgid "Static application analysis"
 msgstr "アプリケーションの静的解析"
 
 #. {ph0}: <code>.asar</code>
 #. {ph1}: <code>"D:/apps/example"</code>
-#: website/public/get-started/index.html:1679
+#: website/public/get-started/index.html:1685
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3065,13 +3065,13 @@ msgid ""
 "Windows, a path such as {ph1} works here."
 msgstr "パスを、展開したアプリのディレクトリーまたは{ph0}ファイルに置き換えてください。Windowsでは、{ph1}のようなパスを使えます。"
 
-#: website/public/get-started/index.html:1685
+#: website/public/get-started/index.html:1691
 msgctxt "page:get-started/index.html"
 msgid "Where do I find an app's .asar file?"
 msgstr "アプリの.asarファイルはどこにありますか？"
 
 #. {ph0}: <code>resources</code>
-#: website/public/get-started/index.html:1686
+#: website/public/get-started/index.html:1692
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "Electron apps usually keep it in a {ph0} folder:"
@@ -3082,7 +3082,7 @@ msgstr "Electronアプリでは、通常{ph0}フォルダーにあります："
 #. {ph2}: <code
 #. >C:\Users\&lt;you&gt;\AppData\Local\Programs\&lt;App&gt;\resources\app.asar</code
 #. >
-#: website/public/get-started/index.html:1691
+#: website/public/get-started/index.html:1697
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Windows:{ph1} {ph2}"
@@ -3094,7 +3094,7 @@ msgstr "{ph0}Windows：{ph1}{ph2}"
 #. >/Applications/&lt;App&gt;.app/Contents/Resources/app.asar</code >
 #. {ph3}: <em>
 #. {ph4}: </em>
-#: website/public/get-started/index.html:1697
+#: website/public/get-started/index.html:1703
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3105,20 +3105,20 @@ msgstr "{ph0}macOS：{ph1}{ph2}（アプリを右クリックして{ph3}パッ�
 #. {ph0}: <strong>
 #. {ph1}: </strong>
 #. {ph2}: <code>/opt/&lt;App&gt;/resources/app.asar</code>
-#: website/public/get-started/index.html:1705
+#: website/public/get-started/index.html:1711
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Linux:{ph1} often {ph2}"
 msgstr "{ph0}Linux：{ph1}多くの場合は{ph2}"
 
 #. {ph0}: <code>app.asar</code>
-#: website/public/get-started/index.html:1710
+#: website/public/get-started/index.html:1716
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "Some apps install elsewhere. Search the app's folder for {ph0}."
 msgstr "ほかの場所にインストールされるアプリもあります。アプリのフォルダーで{ph0}を検索してください。"
 
-#: website/public/get-started/index.html:1715
+#: website/public/get-started/index.html:1721
 msgctxt "page:get-started/index.html"
 msgid ""
 "The result identifies the app, shows connections between modules and gives "
@@ -3128,20 +3128,20 @@ msgstr ""
 "結果では、アプリが特定され、モジュール間のつながりとそのソースの位置が示されます。REAが解決できなかったつながりは、結果の中で明示されます。"
 
 #. {ph0}: <code>rea</code>
-#: website/public/get-started/index.html:1720
+#: website/public/get-started/index.html:1726
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "If you'd like a permanent {ph0} command in your shell:"
 msgstr "シェルで{ph0}コマンドをいつでも使えるようにしたい場合："
 
-#: website/public/get-started/index.html:1726
+#: website/public/get-started/index.html:1732
 msgctxt "page:get-started/index.html"
 msgid "Install the CLI"
 msgstr "CLIをインストールする"
 
 #. {ph0}: <a href="../guides/javascript/" >
 #. {ph1}: </a >
-#: website/public/get-started/index.html:1738
+#: website/public/get-started/index.html:1744
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Continue with the JavaScript application guide{ph1}"
@@ -3181,18 +3181,18 @@ msgid ""
 msgstr ""
 "macOSまたはLinuxでHopperを接続します。上のセットアップコマンドを実行すると、既存のインストールを検出するか、承認用のインストール計画を提示します。"
 
-#: website/public/get-started/index.html:1797
+#: website/public/get-started/index.html:1803
 msgctxt "page:get-started/index.html"
 msgid "Getting help"
 msgstr "困ったときは"
 
-#: website/public/get-started/index.html:1799
+#: website/public/get-started/index.html:1805
 msgctxt "page:get-started/index.html"
 msgid "If your agent doesn't see REA"
 msgstr "エージェントにREAが表示されない場合"
 
 #. {ph0}: <code>doctor</code>
-#: website/public/get-started/index.html:1800
+#: website/public/get-started/index.html:1806
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3200,22 +3200,22 @@ msgid ""
 "{ph0}; for Codex:"
 msgstr "セットアップ後にクライアントを再起動するか、再接続してください。REAの接続は{ph0}で確認できます。Codexの場合："
 
-#: website/public/get-started/index.html:1811
+#: website/public/get-started/index.html:1817
 msgctxt "page:get-started/index.html"
 msgid "If a provider needs attention"
 msgstr "解析ツールに問題がある場合"
 
-#: website/public/get-started/index.html:1812
+#: website/public/get-started/index.html:1818
 msgctxt "page:get-started/index.html"
 msgid "Check the provider you're using. For Ghidra:"
 msgstr "使用している解析ツールを確認してください。Ghidraの場合："
 
-#: website/public/get-started/index.html:1815
+#: website/public/get-started/index.html:1821
 msgctxt "page:get-started/index.html"
 msgid "Check one provider"
 msgstr "1つの解析ツールを確認"
 
-#: website/public/get-started/index.html:1827
+#: website/public/get-started/index.html:1833
 msgctxt "page:get-started/index.html"
 msgid "The report gives the failed check and a suggested next step."
 msgstr "レポートには、失敗したチェックと推奨される次のステップが表示されます。"
@@ -3224,7 +3224,7 @@ msgstr "レポートには、失敗したチェックと推奨される次のス
 #. {ph1}: </a >
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/get-started/index.html:1893
+#: website/public/get-started/index.html:1899
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3235,7 +3235,7 @@ msgstr "{ph0}REAのよくある質問{ph1}{ph2}更新、エージェント、解
 #. {ph1}: </a >
 #. {ph2}: <span >
 #. {ph3}: </span >
-#: website/public/get-started/index.html:1897
+#: website/public/get-started/index.html:1903
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3247,7 +3247,7 @@ msgstr "{ph0}調査ガイドを選ぶ{ph1}{ph2}バイナリ、Electronアプリ�
 #. {ph1}: </a >
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/get-started/index.html:1904
+#: website/public/get-started/index.html:1910
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3259,7 +3259,7 @@ msgstr "{ph0}GitHub Issues{ph1}{ph2}実行したコマンドと診断結果を�
 #. {ph1}: </a >
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/get-started/index.html:1908
+#: website/public/get-started/index.html:1914
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3321,22 +3321,22 @@ msgctxt "page:get-started/index.html"
 msgid "Copy REA installation prompt"
 msgstr "REAのインストールプロンプトをコピー"
 
-#: website/public/get-started/index.html:1668
+#: website/public/get-started/index.html:1674
 msgctxt "page:get-started/index.html"
 msgid "Copy JavaScript analysis command"
 msgstr "JavaScriptの解析コマンドをコピー"
 
-#: website/public/get-started/index.html:1727
+#: website/public/get-started/index.html:1733
 msgctxt "page:get-started/index.html"
 msgid "Copy CLI installation command"
 msgstr "CLIのインストールコマンドをコピー"
 
-#: website/public/get-started/index.html:1816
+#: website/public/get-started/index.html:1822
 msgctxt "page:get-started/index.html"
 msgid "Copy provider diagnosis command"
 msgstr "解析ツールの診断コマンドをコピー"
 
-#: website/public/get-started/index.html:1953
+#: website/public/get-started/index.html:1959
 msgctxt "page:get-started/index.html"
 msgid "Back to top"
 msgstr "ページ上部へ"
@@ -10107,19 +10107,6 @@ msgctxt "page:first-investigation/index.html"
 msgid "A supplied example · {ph0} and npm · Your coding agent"
 msgstr "用意された例 · {ph0}とnpm · コーディングエージェント"
 
-#. {ph0}: <span translate="no">Node.js</span>
-#. {ph1}: <a href="../get-started/">
-#. {ph2}: </a >
-#: website/public/first-investigation/index.html:261
-#, python-brace-format
-msgctxt "page:first-investigation/index.html"
-msgid ""
-"Use a coding agent such as Claude Code, Codex or Cursor. You’ll need {ph0} "
-"and npm; the {ph1}setup guide lists supported versions{ph2}."
-msgstr ""
-"Claude "
-"Code、Codex、Cursorなどのコーディングエージェントを使います。{ph0}とnpmが必要です。{ph1}対応バージョンはセットアップガイドに記載しています{ph2}。"
-
 #. {ph0}: <span class="flow-label" >
 #. {ph1}: <span translate="no">renderer.js</span>
 #. {ph2}: </span >
@@ -10223,19 +10210,6 @@ msgstr ""
 msgctxt "page:get-started/index.html"
 msgid "Don't have {ph0}, or not sure?"
 msgstr "{ph0}が入っていない、またはよくわからない場合は？"
-
-#. {ph0}: <code>node -v</code>
-#. {ph1}: <span translate="no">Node.js</span>
-#: website/public/get-started/index.html:316
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"If {ph0} prints v22.23.4+, v24.22.1+ or v26.12.1+, you're ready. If it "
-"prints an older version or \"not recognized\" / \"command not found\", "
-"install {ph1} 24 LTS:"
-msgstr ""
-"{ph0}がv22.23.4以降、v24.22.1以降、またはv26.12.1以降を表示すれば準備完了です。古いバージョンや「認識されていません」「command"
-" not found」と表示された場合は、{ph1} 24 LTSをインストールしてください："
 
 #. {ph0}: <span translate="no">export.js</span>
 #: website/public/guides/browser/index.html:481
@@ -12229,88 +12203,88 @@ msgstr "JavaScript / Electron"
 
 #. {ph0}: <a href="../guides/javascript/">
 #. {ph1}: </a>
-#: website/public/get-started/index.html:1488
-#: website/public/get-started/index.html:1493
-#: website/public/get-started/index.html:1498
-#: website/public/get-started/index.html:1508
-#: website/public/get-started/index.html:1518
-#: website/public/get-started/index.html:1528
-#: website/public/get-started/index.html:1538
-#: website/public/get-started/index.html:1548
-#: website/public/get-started/index.html:1558
-#: website/public/get-started/index.html:1568
-#: website/public/get-started/index.html:1578
-#: website/public/get-started/index.html:1588
-#: website/public/get-started/index.html:1598
-#: website/public/get-started/index.html:1608
-#: website/public/get-started/index.html:1618
-#: website/public/get-started/index.html:1628
+#: website/public/get-started/index.html:1494
+#: website/public/get-started/index.html:1499
+#: website/public/get-started/index.html:1504
+#: website/public/get-started/index.html:1514
+#: website/public/get-started/index.html:1524
+#: website/public/get-started/index.html:1534
+#: website/public/get-started/index.html:1544
+#: website/public/get-started/index.html:1554
+#: website/public/get-started/index.html:1564
+#: website/public/get-started/index.html:1574
+#: website/public/get-started/index.html:1584
+#: website/public/get-started/index.html:1594
+#: website/public/get-started/index.html:1604
+#: website/public/get-started/index.html:1614
+#: website/public/get-started/index.html:1624
+#: website/public/get-started/index.html:1634
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Open guide{ph1}"
 msgstr "{ph0}ガイドを開く{ph1}"
 
-#: website/public/get-started/index.html:1491
+#: website/public/get-started/index.html:1497
 msgctxt "page:get-started/index.html"
 msgid "Website"
 msgstr "Webサイト"
 
-#: website/public/get-started/index.html:1496
+#: website/public/get-started/index.html:1502
 msgctxt "page:get-started/index.html"
 msgid ".NET / Flutter / packages"
 msgstr ".NET / Flutter / パッケージ"
 
-#: website/public/get-started/index.html:1506
+#: website/public/get-started/index.html:1512
 msgctxt "page:get-started/index.html"
 msgid "Android APK"
 msgstr "Android APK"
 
-#: website/public/get-started/index.html:1516
+#: website/public/get-started/index.html:1522
 msgctxt "page:get-started/index.html"
 msgid "Android device"
 msgstr "Android端末"
 
-#: website/public/get-started/index.html:1526
+#: website/public/get-started/index.html:1532
 msgctxt "page:get-started/index.html"
 msgid "Android resources"
 msgstr "Androidリソース"
 
-#: website/public/get-started/index.html:1536
+#: website/public/get-started/index.html:1542
 msgctxt "page:get-started/index.html"
 msgid "JEB project"
 msgstr "JEBプロジェクト"
 
-#: website/public/get-started/index.html:1546
+#: website/public/get-started/index.html:1552
 msgctxt "page:get-started/index.html"
 msgid "Firmware"
 msgstr "ファームウェア"
 
-#: website/public/get-started/index.html:1556
+#: website/public/get-started/index.html:1562
 msgctxt "page:get-started/index.html"
 msgid "WASM"
 msgstr "WASM"
 
-#: website/public/get-started/index.html:1586
+#: website/public/get-started/index.html:1592
 msgctxt "page:get-started/index.html"
 msgid "ELF / Linux crash"
 msgstr "ELF / Linuxクラッシュ"
 
-#: website/public/get-started/index.html:1596
+#: website/public/get-started/index.html:1602
 msgctxt "page:get-started/index.html"
 msgid "HAR / SAZ / mitmproxy"
 msgstr "HAR / SAZ / mitmproxy"
 
-#: website/public/get-started/index.html:1606
+#: website/public/get-started/index.html:1612
 msgctxt "page:get-started/index.html"
 msgid "PCAP / PCAPNG"
 msgstr "PCAP / PCAPNG"
 
-#: website/public/get-started/index.html:1616
+#: website/public/get-started/index.html:1622
 msgctxt "page:get-started/index.html"
 msgid "Logic signals"
 msgstr "ロジック信号"
 
-#: website/public/get-started/index.html:1626
+#: website/public/get-started/index.html:1632
 msgctxt "page:get-started/index.html"
 msgid "Process behavior"
 msgstr "プロセスの動作"
@@ -12329,7 +12303,7 @@ msgstr "プロセスの動作"
 #. {ph5}: </a >
 #. {ph6}: <a href="../guides/">
 #. {ph7}: </a>
-#: website/public/get-started/index.html:1638
+#: website/public/get-started/index.html:1644
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -12339,18 +12313,18 @@ msgstr ""
 "{ph0}Flutterガイド{ph1} · {ph2}パッケージとリソース{ph3} · {ph4}EVMバイトコード{ph5} · "
 "{ph6}すべての調査ガイド{ph7}"
 
-#: website/public/get-started/index.html:1658
+#: website/public/get-started/index.html:1664
 msgctxt "page:get-started/index.html"
 msgid "Use REA from a terminal"
 msgstr "ターミナルからREAを使う"
 
-#: website/public/get-started/index.html:1660
+#: website/public/get-started/index.html:1666
 msgctxt "page:get-started/index.html"
 msgid "CLI commands, global installation and curl"
 msgstr "CLIコマンド、グローバルインストール、curl"
 
 #. {ph0}: <code>main</code>
-#: website/public/get-started/index.html:1757
+#: website/public/get-started/index.html:1763
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -12358,7 +12332,7 @@ msgid ""
 "list. Ghidra must be configured first."
 msgstr "{ph0}を、対象の関数一覧にある関数名またはアドレスに置き換えてください。先にGhidraの設定が必要です。"
 
-#: website/public/get-started/index.html:1804
+#: website/public/get-started/index.html:1810
 msgctxt "page:get-started/index.html"
 msgid ""
 "Use the client check in step 3 with your setup ID. In editor clients, enable"
@@ -12366,12 +12340,12 @@ msgid ""
 msgstr ""
 "手順3のクライアントチェックに、お使いのセットアップIDを指定してください。エディター型のクライアントでは、MCP設定でREAを有効にし、エージェントのチャットでツールの使用を許可します。"
 
-#: website/public/get-started/index.html:1832
+#: website/public/get-started/index.html:1838
 msgctxt "page:get-started/index.html"
 msgid "Windows, WSL and paths with spaces"
 msgstr "Windows、WSL、スペースを含むパス"
 
-#: website/public/get-started/index.html:1833
+#: website/public/get-started/index.html:1839
 msgctxt "page:get-started/index.html"
 msgid ""
 "Use Windows PowerShell for Windows clients and analysis tools. If your agent"
@@ -12381,19 +12355,19 @@ msgstr ""
 "Windowsのクライアントや解析ツールにはWindows "
 "PowerShellを使ってください。エージェントがWSL内で動く場合は、そのLinux環境内にNode.jsとREAをインストールし、Linuxのパスを使います。ヘッドレスの解析ツールはREAと同じホストで動作します。"
 
-#: website/public/get-started/index.html:1842
+#: website/public/get-started/index.html:1848
 msgctxt "page:get-started/index.html"
 msgid "Windows setup command:"
 msgstr "Windows用のセットアップコマンド："
 
-#: website/public/get-started/index.html:1859
+#: website/public/get-started/index.html:1865
 msgctxt "page:get-started/index.html"
 msgid "Update or remove REA"
 msgstr "REAを更新または削除する"
 
 #. {ph0}: <code>rea update</code>
 #. {ph1}: <code>npx rea-agents@latest uninstall</code>
-#: website/public/get-started/index.html:1879
+#: website/public/get-started/index.html:1885
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -12405,7 +12379,7 @@ msgstr ""
 #. {ph0}: <a href="https://github.com/morluto/rea/blob/main/docs/getting-
 #. started/installation.md#diagnose-update-and-remove" >
 #. {ph1}: </a >
-#: website/public/get-started/index.html:1885
+#: website/public/get-started/index.html:1891
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Update and uninstall details{ph1}"
@@ -12436,10 +12410,10 @@ msgstr "Windows用REAセットアップコマンドをコピー"
 #: website/public/get-started/index.html:1382
 #: website/public/get-started/index.html:1408
 #: website/public/get-started/index.html:1425
-#: website/public/get-started/index.html:1746
-#: website/public/get-started/index.html:1770
-#: website/public/get-started/index.html:1846
-#: website/public/get-started/index.html:1868
+#: website/public/get-started/index.html:1752
+#: website/public/get-started/index.html:1776
+#: website/public/get-started/index.html:1852
+#: website/public/get-started/index.html:1874
 msgctxt "page:get-started/index.html"
 msgid "Copy command"
 msgstr "コマンドをコピー"
@@ -12536,12 +12510,12 @@ msgstr ""
 "接続済みの従来型1.4.0 "
 "GUIサーバーでは、動作確認済みの{ph0}、{ph1}、任意の{ph2}をファイルにコピーしてください。REAに調査を頼む前に、IDAで元のバイナリーを開き、接続先のプラグインを起動します。"
 
-#: website/public/get-started/index.html:1566
+#: website/public/get-started/index.html:1572
 msgctxt "page:get-started/index.html"
 msgid "SQLite database"
 msgstr "SQLiteデータベース"
 
-#: website/public/get-started/index.html:1576
+#: website/public/get-started/index.html:1582
 msgctxt "page:get-started/index.html"
 msgid "EVM bytecode"
 msgstr "EVMバイトコード"
@@ -12557,18 +12531,6 @@ msgid ""
 "After installation, reopen your terminal and return to the working folder. "
 "Then start Codex:"
 msgstr "インストール後、ターミナルを開き直して作業フォルダーに戻ります。その後、Codexを起動してください。"
-
-#. {ph0}: <a href="https://nodejs.org/en/download" >
-#. {ph1}: </a >
-#: website/public/get-started/index.html:371
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"For a first installation, download the {ph0}Node.js 24 LTS macOS installer "
-"(.pkg){ph1}, open it and follow the installer. Then reopen Terminal."
-msgstr ""
-"初めてインストールする場合は、{ph0}Node.js 24 "
-"LTSのmacOSインストーラー（.pkg）{ph1}をダウンロードし、開いて案内に従ってください。その後、ターミナルを開き直します。"
 
 #: website/public/get-started/index.html:378
 msgctxt "page:get-started/index.html"
@@ -13000,7 +12962,7 @@ msgid "Other install options: {ph0}{ph1} →{ph2}"
 msgstr "その他のインストール方法：{ph0}{ph1} →{ph2}"
 
 #. {ph0}: <code>rea setup</code>
-#: website/public/get-started/index.html:1784
+#: website/public/get-started/index.html:1790
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -13036,7 +12998,7 @@ msgstr "ビルド済みのソースディレクトリで、下の{ph2}コマン�
 
 #. {ph0}: <code>rea</code>
 #. {ph1}: <code>"$HOME/.local/bin/rea" setup</code>
-#: website/public/get-started/index.html:1788
+#: website/public/get-started/index.html:1794
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -14041,7 +14003,7 @@ msgid ""
 "commands, use {ph0} followed by the command."
 msgstr "更新後に表示されるセットアップ更新コマンドを実行してください。単発のCLI操作では、{ph0}の後にコマンドを続けてください。"
 
-#: website/public/get-started/index.html:1860
+#: website/public/get-started/index.html:1866
 msgctxt "page:get-started/index.html"
 msgid ""
 "To refresh your agent connection, run the latest setup command again, review"
@@ -14057,7 +14019,7 @@ msgstr ""
 #: website/public/examples/dino-lab/index.html:508
 #: website/public/faq/index.html:775
 #: website/public/first-investigation/index.html:570
-#: website/public/get-started/index.html:1927
+#: website/public/get-started/index.html:1933
 #: website/public/guides/browser/index.html:543
 #: website/public/guides/ghidra-ida-ai-agent/index.html:456
 #: website/public/guides/index.html:366
@@ -14087,7 +14049,7 @@ msgstr ""
 #: website/public/examples/dino-lab/index.html:511
 #: website/public/faq/index.html:778
 #: website/public/first-investigation/index.html:573
-#: website/public/get-started/index.html:1930
+#: website/public/get-started/index.html:1936
 #: website/public/guides/browser/index.html:546
 #: website/public/guides/ghidra-ida-ai-agent/index.html:459
 #: website/public/guides/index.html:369
@@ -14116,7 +14078,7 @@ msgstr "プロダクト"
 #: website/public/examples/dino-lab/index.html:513
 #: website/public/faq/index.html:780
 #: website/public/first-investigation/index.html:575
-#: website/public/get-started/index.html:1932
+#: website/public/get-started/index.html:1938
 #: website/public/guides/browser/index.html:548
 #: website/public/guides/ghidra-ida-ai-agent/index.html:461
 #: website/public/guides/index.html:371
@@ -14146,7 +14108,7 @@ msgstr "{ph0}はじめる{ph1}"
 #: website/public/examples/dino-lab/index.html:514
 #: website/public/faq/index.html:781
 #: website/public/first-investigation/index.html:576
-#: website/public/get-started/index.html:1933
+#: website/public/get-started/index.html:1939
 #: website/public/guides/browser/index.html:549
 #: website/public/guides/ghidra-ida-ai-agent/index.html:462
 #: website/public/guides/index.html:372
@@ -14176,7 +14138,7 @@ msgstr "{ph0}ガイド{ph1}"
 #: website/public/examples/dino-lab/index.html:515
 #: website/public/faq/index.html:782
 #: website/public/first-investigation/index.html:577
-#: website/public/get-started/index.html:1934
+#: website/public/get-started/index.html:1940
 #: website/public/guides/browser/index.html:550
 #: website/public/guides/ghidra-ida-ai-agent/index.html:463
 #: website/public/guides/index.html:373
@@ -14206,7 +14168,7 @@ msgstr "{ph0}事例{ph1}"
 #: website/public/examples/dino-lab/index.html:517
 #: website/public/faq/index.html:784
 #: website/public/first-investigation/index.html:579
-#: website/public/get-started/index.html:1936
+#: website/public/get-started/index.html:1942
 #: website/public/guides/browser/index.html:552
 #: website/public/guides/ghidra-ida-ai-agent/index.html:465
 #: website/public/guides/index.html:375
@@ -14234,7 +14196,7 @@ msgstr "{ph0}ドキュメント{ph1}"
 #: website/public/examples/dino-lab/index.html:521
 #: website/public/faq/index.html:788
 #: website/public/first-investigation/index.html:583
-#: website/public/get-started/index.html:1940
+#: website/public/get-started/index.html:1946
 #: website/public/guides/browser/index.html:556
 #: website/public/guides/ghidra-ida-ai-agent/index.html:469
 #: website/public/guides/index.html:379
@@ -14263,7 +14225,7 @@ msgstr "コミュニティ"
 #: website/public/examples/dino-lab/index.html:525
 #: website/public/faq/index.html:792
 #: website/public/first-investigation/index.html:587
-#: website/public/get-started/index.html:1944
+#: website/public/get-started/index.html:1950
 #: website/public/guides/browser/index.html:560
 #: website/public/guides/ghidra-ida-ai-agent/index.html:473
 #: website/public/guides/index.html:383
@@ -14293,7 +14255,7 @@ msgstr "{ph0}X{ph1}"
 #: website/public/examples/dino-lab/index.html:526
 #: website/public/faq/index.html:793
 #: website/public/first-investigation/index.html:588
-#: website/public/get-started/index.html:1945
+#: website/public/get-started/index.html:1951
 #: website/public/guides/browser/index.html:561
 #: website/public/guides/ghidra-ida-ai-agent/index.html:474
 #: website/public/guides/index.html:384
@@ -14323,7 +14285,7 @@ msgstr "{ph0}貢献者{ph1}"
 #: website/public/examples/dino-lab/index.html:530
 #: website/public/faq/index.html:797
 #: website/public/first-investigation/index.html:592
-#: website/public/get-started/index.html:1949
+#: website/public/get-started/index.html:1955
 #: website/public/guides/browser/index.html:565
 #: website/public/guides/ghidra-ida-ai-agent/index.html:478
 #: website/public/guides/index.html:388
@@ -14344,7 +14306,7 @@ msgctxt "shared"
 msgid "{ph0}MIT license{ph1}"
 msgstr "{ph0}MITライセンス{ph1}"
 
-#: website/public/get-started/index.html:1761
+#: website/public/get-started/index.html:1767
 msgctxt "page:get-started/index.html"
 msgid ""
 "On macOS or Linux, prepare Node.js first. Review an installer from a release"
@@ -16828,6 +16790,83 @@ msgctxt "page:index.html"
 msgid ""
 "{ph0}{ph1}we've been training something new{ph2} {ph3}learn more{ph4}{ph5}"
 msgstr "{ph0}{ph1}新しい何かを学習させてきました{ph2} {ph3}詳しく見る{ph4}{ph5}"
+
+#. {ph0}: <a href="../get-started/">
+#. {ph1}: </a>
+#. {ph2}: <code>ps</code>
+#: website/public/first-investigation/index.html:261
+#, python-brace-format
+msgctxt "page:first-investigation/index.html"
+msgid ""
+"Ask your agent to check the {ph0}setup guide{ph1}. Linux needs {ph2} from "
+"procps. On macOS the first run may need Swift. Windows needs x64 Node.js."
+msgstr ""
+"エージェントに{ph0}セットアップガイド{ph1}を確認してもらってください。Linux では procps の {ph2} が必要です。macOS "
+"では初回実行時に Swift が必要になることがあります。Windows では x64 版の Node.js が必要です。"
+
+#. {ph0}: <code>node -v</code>
+#. {ph1}: <span translate="no">Node.js</span>
+#: website/public/get-started/index.html:316
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"If {ph0} prints v22.23.4+, v24.22.1+ or v26.12.1+, you're ready. For an "
+"older version or a missing command, follow the {ph1} instructions for your "
+"system below."
+msgstr ""
+"{ph0} で v22.23.4+、v24.22.1+、v26.12.1+ "
+"のいずれかが表示されれば準備完了です。バージョンが古い場合やコマンドが見つからない場合は、以下の手順に従い、お使いの OS に合った {ph1} "
+"をインストールしてください。"
+
+#. {ph0}: <a href="https://nodejs.org/en/download" >
+#. {ph1}: </a >
+#: website/public/get-started/index.html:371
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
+"24 LTS installer (.pkg){ph1}. Reopen Terminal."
+msgstr ""
+"macOS 12～13.4 では Node.js 22（22.23.4+）を使用してください。13.5 以降では{ph0}Node.js 24 LTS "
+"のインストーラ（.pkg）{ph1}を実行します。その後、ターミナルを開き直してください。"
+
+#. {ph0}: <a
+#. href="https://github.com/morluto/rea/blob/main/docs/reference/supported-
+#. targets.md#host-compatibility" >
+#. {ph1}: </a >
+#: website/public/get-started/index.html:1487
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid "Node.js + npm {ph0}and system tools{ph1}"
+msgstr "Node.js + npm {ph0}とシステムツール{ph1}"
+
+#, python-brace-format
+#~ msgctxt "page:first-investigation/index.html"
+#~ msgid ""
+#~ "Use a coding agent such as Claude Code, Codex or Cursor. You’ll need {ph0} "
+#~ "and npm; the {ph1}setup guide lists supported versions{ph2}."
+#~ msgstr ""
+#~ "Claude "
+#~ "Code、Codex、Cursorなどのコーディングエージェントを使います。{ph0}とnpmが必要です。{ph1}対応バージョンはセットアップガイドに記載しています{ph2}。"
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "If {ph0} prints v22.23.4+, v24.22.1+ or v26.12.1+, you're ready. If it "
+#~ "prints an older version or \"not recognized\" / \"command not found\", "
+#~ "install {ph1} 24 LTS:"
+#~ msgstr ""
+#~ "{ph0}がv22.23.4以降、v24.22.1以降、またはv26.12.1以降を表示すれば準備完了です。古いバージョンや「認識されていません」「command"
+#~ " not found」と表示された場合は、{ph1} 24 LTSをインストールしてください："
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "For a first installation, download the {ph0}Node.js 24 LTS macOS installer "
+#~ "(.pkg){ph1}, open it and follow the installer. Then reopen Terminal."
+#~ msgstr ""
+#~ "初めてインストールする場合は、{ph0}Node.js 24 "
+#~ "LTSのmacOSインストーラー（.pkg）{ph1}をダウンロードし、開いて案内に従ってください。その後、ターミナルを開き直します。"
 
 #, python-brace-format
 #~ msgctxt "page:index.html"

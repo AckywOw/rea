@@ -64,7 +64,7 @@ msgstr "작성자: N0zoM1z0 · 2026년 10월 10일"
 #: website/public/examples/dino-lab/index.html:534
 #: website/public/faq/index.html:801
 #: website/public/first-investigation/index.html:596
-#: website/public/get-started/index.html:1953
+#: website/public/get-started/index.html:1959
 #: website/public/guides/browser/index.html:569
 #: website/public/guides/ghidra-ida-ai-agent/index.html:482
 #: website/public/guides/index.html:392
@@ -2956,13 +2956,13 @@ msgstr "터미널"
 #: website/public/get-started/index.html:1382
 #: website/public/get-started/index.html:1408
 #: website/public/get-started/index.html:1425
-#: website/public/get-started/index.html:1668
-#: website/public/get-started/index.html:1727
-#: website/public/get-started/index.html:1746
-#: website/public/get-started/index.html:1770
-#: website/public/get-started/index.html:1816
-#: website/public/get-started/index.html:1846
-#: website/public/get-started/index.html:1868
+#: website/public/get-started/index.html:1674
+#: website/public/get-started/index.html:1733
+#: website/public/get-started/index.html:1752
+#: website/public/get-started/index.html:1776
+#: website/public/get-started/index.html:1822
+#: website/public/get-started/index.html:1852
+#: website/public/get-started/index.html:1874
 msgctxt "page:get-started/index.html"
 msgid "Copy"
 msgstr "복사"
@@ -3176,26 +3176,26 @@ msgid ""
 msgstr "{ph0}모든 시스템:{ph1} 폴더를 터미널 창으로 드래그하면 해당 경로가 나타납니다."
 
 #: website/public/get-started/index.html:1073
-#: website/public/get-started/index.html:1839
+#: website/public/get-started/index.html:1845
 msgctxt "page:get-started/index.html"
 msgid "In a terminal, put quotes around a path that contains spaces."
 msgstr "터미널에서는 공백이 있는 경로를 따옴표로 감싸세요."
 
-#: website/public/get-started/index.html:1661
+#: website/public/get-started/index.html:1667
 msgctxt "page:get-started/index.html"
 msgid ""
 "Analyze a JavaScript or Electron application folder or ASAR archive without "
 "running the app:"
 msgstr "앱을 실행하지 않고 JavaScript 또는 Electron 앱 폴더나 ASAR 파일을 분석합니다:"
 
-#: website/public/get-started/index.html:1667
+#: website/public/get-started/index.html:1673
 msgctxt "page:get-started/index.html"
 msgid "Static application analysis"
 msgstr "정적 애플리케이션 분석"
 
 #. {ph0}: <code>.asar</code>
 #. {ph1}: <code>"D:/apps/example"</code>
-#: website/public/get-started/index.html:1679
+#: website/public/get-started/index.html:1685
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3203,13 +3203,13 @@ msgid ""
 "Windows, a path such as {ph1} works here."
 msgstr "경로를 압축을 푼 앱 폴더나 {ph0} 파일로 바꾸세요. Windows에서는 {ph1} 같은 경로를 사용할 수 있습니다."
 
-#: website/public/get-started/index.html:1685
+#: website/public/get-started/index.html:1691
 msgctxt "page:get-started/index.html"
 msgid "Where do I find an app's .asar file?"
 msgstr "앱의 .asar 파일은 어디에 있나요?"
 
 #. {ph0}: <code>resources</code>
-#: website/public/get-started/index.html:1686
+#: website/public/get-started/index.html:1692
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "Electron apps usually keep it in a {ph0} folder:"
@@ -3220,7 +3220,7 @@ msgstr "Electron 앱은 보통 {ph0} 폴더에 이 파일을 둡니다:"
 #. {ph2}: <code
 #. >C:\Users\&lt;you&gt;\AppData\Local\Programs\&lt;App&gt;\resources\app.asar</code
 #. >
-#: website/public/get-started/index.html:1691
+#: website/public/get-started/index.html:1697
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Windows:{ph1} {ph2}"
@@ -3232,7 +3232,7 @@ msgstr "{ph0}Windows:{ph1} {ph2}"
 #. >/Applications/&lt;App&gt;.app/Contents/Resources/app.asar</code >
 #. {ph3}: <em>
 #. {ph4}: </em>
-#: website/public/get-started/index.html:1697
+#: website/public/get-started/index.html:1703
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3243,20 +3243,20 @@ msgstr "{ph0}macOS:{ph1} {ph2}(앱을 마우스 오른쪽 버튼으로 클릭한
 #. {ph0}: <strong>
 #. {ph1}: </strong>
 #. {ph2}: <code>/opt/&lt;App&gt;/resources/app.asar</code>
-#: website/public/get-started/index.html:1705
+#: website/public/get-started/index.html:1711
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Linux:{ph1} often {ph2}"
 msgstr "{ph0}Linux:{ph1} 대개 {ph2}"
 
 #. {ph0}: <code>app.asar</code>
-#: website/public/get-started/index.html:1710
+#: website/public/get-started/index.html:1716
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "Some apps install elsewhere. Search the app's folder for {ph0}."
 msgstr "다른 위치에 설치되는 앱도 있습니다. 앱 폴더에서 {ph0}을 찾아보세요."
 
-#: website/public/get-started/index.html:1715
+#: website/public/get-started/index.html:1721
 msgctxt "page:get-started/index.html"
 msgid ""
 "The result identifies the app, shows connections between modules and gives "
@@ -3265,20 +3265,20 @@ msgid ""
 msgstr "결과에는 앱의 식별 정보, 모듈 간 연결과 소스 위치가 나옵니다. REA가 연결을 확인하지 못한 부분도 표시됩니다."
 
 #. {ph0}: <code>rea</code>
-#: website/public/get-started/index.html:1720
+#: website/public/get-started/index.html:1726
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "If you'd like a permanent {ph0} command in your shell:"
 msgstr "셸에서 {ph0} 명령을 항상 사용할 수 있도록 설치하려면:"
 
-#: website/public/get-started/index.html:1726
+#: website/public/get-started/index.html:1732
 msgctxt "page:get-started/index.html"
 msgid "Install the CLI"
 msgstr "CLI 설치"
 
 #. {ph0}: <a href="../guides/javascript/" >
 #. {ph1}: </a >
-#: website/public/get-started/index.html:1738
+#: website/public/get-started/index.html:1744
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Continue with the JavaScript application guide{ph1}"
@@ -3318,18 +3318,18 @@ msgid ""
 msgstr ""
 "macOS 또는 Linux에서 Hopper를 연결하세요. 위 설정 명령은 기존 설치를 찾거나, 승인할 수 있는 설치 계획을 제안합니다."
 
-#: website/public/get-started/index.html:1797
+#: website/public/get-started/index.html:1803
 msgctxt "page:get-started/index.html"
 msgid "Getting help"
 msgstr "도움 받기"
 
-#: website/public/get-started/index.html:1799
+#: website/public/get-started/index.html:1805
 msgctxt "page:get-started/index.html"
 msgid "If your agent doesn't see REA"
 msgstr "에이전트에서 REA가 보이지 않을 때"
 
 #. {ph0}: <code>doctor</code>
-#: website/public/get-started/index.html:1800
+#: website/public/get-started/index.html:1806
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3337,22 +3337,22 @@ msgid ""
 "{ph0}; for Codex:"
 msgstr "설정 후 클라이언트를 다시 시작하거나 연결하세요. {ph0}로 REA 연결을 확인할 수 있습니다. Codex의 예:"
 
-#: website/public/get-started/index.html:1811
+#: website/public/get-started/index.html:1817
 msgctxt "page:get-started/index.html"
 msgid "If a provider needs attention"
 msgstr "분석 도구에 문제가 있을 때"
 
-#: website/public/get-started/index.html:1812
+#: website/public/get-started/index.html:1818
 msgctxt "page:get-started/index.html"
 msgid "Check the provider you're using. For Ghidra:"
 msgstr "사용 중인 분석 도구를 확인하세요. Ghidra의 예:"
 
-#: website/public/get-started/index.html:1815
+#: website/public/get-started/index.html:1821
 msgctxt "page:get-started/index.html"
 msgid "Check one provider"
 msgstr "분석 도구 하나 진단"
 
-#: website/public/get-started/index.html:1827
+#: website/public/get-started/index.html:1833
 msgctxt "page:get-started/index.html"
 msgid "The report gives the failed check and a suggested next step."
 msgstr "보고서에 실패한 검사와 권장 후속 조치가 나옵니다."
@@ -3361,7 +3361,7 @@ msgstr "보고서에 실패한 검사와 권장 후속 조치가 나옵니다."
 #. {ph1}: </a >
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/get-started/index.html:1893
+#: website/public/get-started/index.html:1899
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3372,7 +3372,7 @@ msgstr "{ph0}REA FAQ{ph1}{ph2}업데이트, 에이전트, 분석에 관한 자�
 #. {ph1}: </a >
 #. {ph2}: <span >
 #. {ph3}: </span >
-#: website/public/get-started/index.html:1897
+#: website/public/get-started/index.html:1903
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3384,7 +3384,7 @@ msgstr "{ph0}분석 가이드 선택{ph1}{ph2}바이너리, Electron 앱, 브라
 #. {ph1}: </a >
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/get-started/index.html:1904
+#: website/public/get-started/index.html:1910
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3396,7 +3396,7 @@ msgstr "{ph0}GitHub 이슈{ph1}{ph2}실행한 명령과 진단 결과를 첨부�
 #. {ph1}: </a >
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/get-started/index.html:1908
+#: website/public/get-started/index.html:1914
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3459,22 +3459,22 @@ msgctxt "page:get-started/index.html"
 msgid "Copy REA installation prompt"
 msgstr "REA 설치 프롬프트 복사"
 
-#: website/public/get-started/index.html:1668
+#: website/public/get-started/index.html:1674
 msgctxt "page:get-started/index.html"
 msgid "Copy JavaScript analysis command"
 msgstr "JavaScript 분석 명령 복사"
 
-#: website/public/get-started/index.html:1727
+#: website/public/get-started/index.html:1733
 msgctxt "page:get-started/index.html"
 msgid "Copy CLI installation command"
 msgstr "CLI 설치 명령 복사"
 
-#: website/public/get-started/index.html:1816
+#: website/public/get-started/index.html:1822
 msgctxt "page:get-started/index.html"
 msgid "Copy provider diagnosis command"
 msgstr "분석 도구 진단 명령 복사"
 
-#: website/public/get-started/index.html:1953
+#: website/public/get-started/index.html:1959
 msgctxt "page:get-started/index.html"
 msgid "Back to top"
 msgstr "맨 위로"
@@ -10364,19 +10364,6 @@ msgctxt "page:first-investigation/index.html"
 msgid "A supplied example · {ph0} and npm · Your coding agent"
 msgstr "제공된 예제 · {ph0}과 npm · 코딩 에이전트"
 
-#. {ph0}: <span translate="no">Node.js</span>
-#. {ph1}: <a href="../get-started/">
-#. {ph2}: </a >
-#: website/public/first-investigation/index.html:261
-#, python-brace-format
-msgctxt "page:first-investigation/index.html"
-msgid ""
-"Use a coding agent such as Claude Code, Codex or Cursor. You’ll need {ph0} "
-"and npm; the {ph1}setup guide lists supported versions{ph2}."
-msgstr ""
-"Claude Code, Codex, Cursor 같은 코딩 에이전트를 사용하세요. {ph0}와 npm이 필요합니다. {ph1}설정 "
-"가이드에 지원 버전이 나와 있습니다{ph2}."
-
 #. {ph0}: <span class="flow-label" >
 #. {ph1}: <span translate="no">renderer.js</span>
 #. {ph2}: </span >
@@ -10480,19 +10467,6 @@ msgstr ""
 msgctxt "page:get-started/index.html"
 msgid "Don't have {ph0}, or not sure?"
 msgstr "{ph0}가 없거나, 설치되어 있는지 확실하지 않나요?"
-
-#. {ph0}: <code>node -v</code>
-#. {ph1}: <span translate="no">Node.js</span>
-#: website/public/get-started/index.html:316
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"If {ph0} prints v22.23.4+, v24.22.1+ or v26.12.1+, you're ready. If it "
-"prints an older version or \"not recognized\" / \"command not found\", "
-"install {ph1} 24 LTS:"
-msgstr ""
-"{ph0}가 v22.23.4+, v24.22.1+ 또는 v26.12.1+를 출력하면 준비가 된 것입니다. 이전 버전이나 ‘인식되지 않음’"
-" / ‘명령을 찾을 수 없음’이 나오면 {ph1} 24 LTS를 설치하세요:"
 
 #. {ph0}: <span translate="no">export.js</span>
 #: website/public/guides/browser/index.html:481
@@ -12575,88 +12549,88 @@ msgstr "JavaScript / Electron"
 
 #. {ph0}: <a href="../guides/javascript/">
 #. {ph1}: </a>
-#: website/public/get-started/index.html:1488
-#: website/public/get-started/index.html:1493
-#: website/public/get-started/index.html:1498
-#: website/public/get-started/index.html:1508
-#: website/public/get-started/index.html:1518
-#: website/public/get-started/index.html:1528
-#: website/public/get-started/index.html:1538
-#: website/public/get-started/index.html:1548
-#: website/public/get-started/index.html:1558
-#: website/public/get-started/index.html:1568
-#: website/public/get-started/index.html:1578
-#: website/public/get-started/index.html:1588
-#: website/public/get-started/index.html:1598
-#: website/public/get-started/index.html:1608
-#: website/public/get-started/index.html:1618
-#: website/public/get-started/index.html:1628
+#: website/public/get-started/index.html:1494
+#: website/public/get-started/index.html:1499
+#: website/public/get-started/index.html:1504
+#: website/public/get-started/index.html:1514
+#: website/public/get-started/index.html:1524
+#: website/public/get-started/index.html:1534
+#: website/public/get-started/index.html:1544
+#: website/public/get-started/index.html:1554
+#: website/public/get-started/index.html:1564
+#: website/public/get-started/index.html:1574
+#: website/public/get-started/index.html:1584
+#: website/public/get-started/index.html:1594
+#: website/public/get-started/index.html:1604
+#: website/public/get-started/index.html:1614
+#: website/public/get-started/index.html:1624
+#: website/public/get-started/index.html:1634
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Open guide{ph1}"
 msgstr "{ph0}가이드 열기{ph1}"
 
-#: website/public/get-started/index.html:1491
+#: website/public/get-started/index.html:1497
 msgctxt "page:get-started/index.html"
 msgid "Website"
 msgstr "웹사이트"
 
-#: website/public/get-started/index.html:1496
+#: website/public/get-started/index.html:1502
 msgctxt "page:get-started/index.html"
 msgid ".NET / Flutter / packages"
 msgstr ".NET / Flutter / 패키지"
 
-#: website/public/get-started/index.html:1506
+#: website/public/get-started/index.html:1512
 msgctxt "page:get-started/index.html"
 msgid "Android APK"
 msgstr "Android APK"
 
-#: website/public/get-started/index.html:1516
+#: website/public/get-started/index.html:1522
 msgctxt "page:get-started/index.html"
 msgid "Android device"
 msgstr "Android 기기"
 
-#: website/public/get-started/index.html:1526
+#: website/public/get-started/index.html:1532
 msgctxt "page:get-started/index.html"
 msgid "Android resources"
 msgstr "Android 리소스"
 
-#: website/public/get-started/index.html:1536
+#: website/public/get-started/index.html:1542
 msgctxt "page:get-started/index.html"
 msgid "JEB project"
 msgstr "JEB 프로젝트"
 
-#: website/public/get-started/index.html:1546
+#: website/public/get-started/index.html:1552
 msgctxt "page:get-started/index.html"
 msgid "Firmware"
 msgstr "펌웨어"
 
-#: website/public/get-started/index.html:1556
+#: website/public/get-started/index.html:1562
 msgctxt "page:get-started/index.html"
 msgid "WASM"
 msgstr "WASM"
 
-#: website/public/get-started/index.html:1586
+#: website/public/get-started/index.html:1592
 msgctxt "page:get-started/index.html"
 msgid "ELF / Linux crash"
 msgstr "ELF / Linux 충돌"
 
-#: website/public/get-started/index.html:1596
+#: website/public/get-started/index.html:1602
 msgctxt "page:get-started/index.html"
 msgid "HAR / SAZ / mitmproxy"
 msgstr "HAR / SAZ / mitmproxy"
 
-#: website/public/get-started/index.html:1606
+#: website/public/get-started/index.html:1612
 msgctxt "page:get-started/index.html"
 msgid "PCAP / PCAPNG"
 msgstr "PCAP / PCAPNG"
 
-#: website/public/get-started/index.html:1616
+#: website/public/get-started/index.html:1622
 msgctxt "page:get-started/index.html"
 msgid "Logic signals"
 msgstr "논리 신호"
 
-#: website/public/get-started/index.html:1626
+#: website/public/get-started/index.html:1632
 msgctxt "page:get-started/index.html"
 msgid "Process behavior"
 msgstr "프로세스 동작"
@@ -12675,7 +12649,7 @@ msgstr "프로세스 동작"
 #. {ph5}: </a >
 #. {ph6}: <a href="../guides/">
 #. {ph7}: </a>
-#: website/public/get-started/index.html:1638
+#: website/public/get-started/index.html:1644
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -12685,18 +12659,18 @@ msgstr ""
 "{ph0}Flutter 가이드{ph1} · {ph2}패키지와 리소스{ph3} · {ph4}EVM 바이트코드{ph5} · {ph6}모든 "
 "조사 가이드{ph7}"
 
-#: website/public/get-started/index.html:1658
+#: website/public/get-started/index.html:1664
 msgctxt "page:get-started/index.html"
 msgid "Use REA from a terminal"
 msgstr "터미널에서 REA 사용하기"
 
-#: website/public/get-started/index.html:1660
+#: website/public/get-started/index.html:1666
 msgctxt "page:get-started/index.html"
 msgid "CLI commands, global installation and curl"
 msgstr "CLI 명령어, 전역 설치, curl"
 
 #. {ph0}: <code>main</code>
-#: website/public/get-started/index.html:1757
+#: website/public/get-started/index.html:1763
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -12704,7 +12678,7 @@ msgid ""
 "list. Ghidra must be configured first."
 msgstr "{ph0}을 대상의 함수 목록에 있는 함수 이름이나 주소로 바꾸세요. 먼저 Ghidra를 설정해야 합니다."
 
-#: website/public/get-started/index.html:1804
+#: website/public/get-started/index.html:1810
 msgctxt "page:get-started/index.html"
 msgid ""
 "Use the client check in step 3 with your setup ID. In editor clients, enable"
@@ -12713,12 +12687,12 @@ msgstr ""
 "3단계의 클라이언트 검사에 사용하는 설정 ID를 지정하세요. 편집기 클라이언트에서는 MCP 설정에서 REA를 활성화하고 에이전트 채팅에서"
 " 도구 사용을 허용하세요."
 
-#: website/public/get-started/index.html:1832
+#: website/public/get-started/index.html:1838
 msgctxt "page:get-started/index.html"
 msgid "Windows, WSL and paths with spaces"
 msgstr "Windows, WSL, 공백이 포함된 경로"
 
-#: website/public/get-started/index.html:1833
+#: website/public/get-started/index.html:1839
 msgctxt "page:get-started/index.html"
 msgid ""
 "Use Windows PowerShell for Windows clients and analysis tools. If your agent"
@@ -12729,19 +12703,19 @@ msgstr ""
 "Linux 환경 안에 Node.js와 REA를 설치하고 Linux 경로를 사용하세요. 헤드리스 분석 도구는 REA와 같은 호스트에서 "
 "실행됩니다."
 
-#: website/public/get-started/index.html:1842
+#: website/public/get-started/index.html:1848
 msgctxt "page:get-started/index.html"
 msgid "Windows setup command:"
 msgstr "Windows 설정 명령어:"
 
-#: website/public/get-started/index.html:1859
+#: website/public/get-started/index.html:1865
 msgctxt "page:get-started/index.html"
 msgid "Update or remove REA"
 msgstr "REA 업데이트 또는 제거하기"
 
 #. {ph0}: <code>rea update</code>
 #. {ph1}: <code>npx rea-agents@latest uninstall</code>
-#: website/public/get-started/index.html:1879
+#: website/public/get-started/index.html:1885
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -12752,7 +12726,7 @@ msgstr "전역 CLI를 설치했다면 {ph0}로 업데이트하세요. REA의 클
 #. {ph0}: <a href="https://github.com/morluto/rea/blob/main/docs/getting-
 #. started/installation.md#diagnose-update-and-remove" >
 #. {ph1}: </a >
-#: website/public/get-started/index.html:1885
+#: website/public/get-started/index.html:1891
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid "{ph0}Update and uninstall details{ph1}"
@@ -12783,10 +12757,10 @@ msgstr "Windows REA 설정 명령어 복사"
 #: website/public/get-started/index.html:1382
 #: website/public/get-started/index.html:1408
 #: website/public/get-started/index.html:1425
-#: website/public/get-started/index.html:1746
-#: website/public/get-started/index.html:1770
-#: website/public/get-started/index.html:1846
-#: website/public/get-started/index.html:1868
+#: website/public/get-started/index.html:1752
+#: website/public/get-started/index.html:1776
+#: website/public/get-started/index.html:1852
+#: website/public/get-started/index.html:1874
 msgctxt "page:get-started/index.html"
 msgid "Copy command"
 msgstr "명령어 복사"
@@ -12885,12 +12859,12 @@ msgstr ""
 "연결된 레거시 1.4.0 GUI 서버의 경우 동작이 확인된 {ph0}, {ph1}, 선택 사항인 {ph2}를 파일에 복사하세요. REA에"
 " 조사를 요청하기 전에 IDA에서 원본 바이너리를 열고 연동할 플러그인을 시작하세요."
 
-#: website/public/get-started/index.html:1566
+#: website/public/get-started/index.html:1572
 msgctxt "page:get-started/index.html"
 msgid "SQLite database"
 msgstr "SQLite 데이터베이스"
 
-#: website/public/get-started/index.html:1576
+#: website/public/get-started/index.html:1582
 msgctxt "page:get-started/index.html"
 msgid "EVM bytecode"
 msgstr "EVM 바이트코드"
@@ -12906,18 +12880,6 @@ msgid ""
 "After installation, reopen your terminal and return to the working folder. "
 "Then start Codex:"
 msgstr "설치 후 터미널을 다시 열고 작업 폴더로 돌아오세요. 그런 다음 Codex를 시작하세요."
-
-#. {ph0}: <a href="https://nodejs.org/en/download" >
-#. {ph1}: </a >
-#: website/public/get-started/index.html:371
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"For a first installation, download the {ph0}Node.js 24 LTS macOS installer "
-"(.pkg){ph1}, open it and follow the installer. Then reopen Terminal."
-msgstr ""
-"처음 설치한다면 {ph0}Node.js 24 LTS macOS 설치 프로그램(.pkg){ph1}을 다운로드하고 열어 안내를 따르세요. "
-"그런 다음 터미널을 다시 여세요."
 
 #: website/public/get-started/index.html:378
 msgctxt "page:get-started/index.html"
@@ -13352,7 +13314,7 @@ msgid "Other install options: {ph0}{ph1} →{ph2}"
 msgstr "다른 설치 방법: {ph0}{ph1} →{ph2}"
 
 #. {ph0}: <code>rea setup</code>
-#: website/public/get-started/index.html:1784
+#: website/public/get-started/index.html:1790
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -13389,7 +13351,7 @@ msgstr "빌드한 소스 디렉터리에서 아래 {ph2} 명령 대신 {ph0}와 
 
 #. {ph0}: <code>rea</code>
 #. {ph1}: <code>"$HOME/.local/bin/rea" setup</code>
-#: website/public/get-started/index.html:1788
+#: website/public/get-started/index.html:1794
 #, python-brace-format
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -14427,7 +14389,7 @@ msgid ""
 "commands, use {ph0} followed by the command."
 msgstr "업데이트가 출력하는 설정 갱신 명령을 실행하세요. CLI를 한 번 실행할 때는 {ph0} 뒤에 원하는 명령을 붙이세요."
 
-#: website/public/get-started/index.html:1860
+#: website/public/get-started/index.html:1866
 msgctxt "page:get-started/index.html"
 msgid ""
 "To refresh your agent connection, run the latest setup command again, review"
@@ -14444,7 +14406,7 @@ msgstr ""
 #: website/public/examples/dino-lab/index.html:508
 #: website/public/faq/index.html:775
 #: website/public/first-investigation/index.html:570
-#: website/public/get-started/index.html:1927
+#: website/public/get-started/index.html:1933
 #: website/public/guides/browser/index.html:543
 #: website/public/guides/ghidra-ida-ai-agent/index.html:456
 #: website/public/guides/index.html:366
@@ -14473,7 +14435,7 @@ msgstr "코딩 에이전트와 함께 어떤 앱이든 작동 방식을 이해�
 #: website/public/examples/dino-lab/index.html:511
 #: website/public/faq/index.html:778
 #: website/public/first-investigation/index.html:573
-#: website/public/get-started/index.html:1930
+#: website/public/get-started/index.html:1936
 #: website/public/guides/browser/index.html:546
 #: website/public/guides/ghidra-ida-ai-agent/index.html:459
 #: website/public/guides/index.html:369
@@ -14502,7 +14464,7 @@ msgstr "제품"
 #: website/public/examples/dino-lab/index.html:513
 #: website/public/faq/index.html:780
 #: website/public/first-investigation/index.html:575
-#: website/public/get-started/index.html:1932
+#: website/public/get-started/index.html:1938
 #: website/public/guides/browser/index.html:548
 #: website/public/guides/ghidra-ida-ai-agent/index.html:461
 #: website/public/guides/index.html:371
@@ -14532,7 +14494,7 @@ msgstr "{ph0}시작하기{ph1}"
 #: website/public/examples/dino-lab/index.html:514
 #: website/public/faq/index.html:781
 #: website/public/first-investigation/index.html:576
-#: website/public/get-started/index.html:1933
+#: website/public/get-started/index.html:1939
 #: website/public/guides/browser/index.html:549
 #: website/public/guides/ghidra-ida-ai-agent/index.html:462
 #: website/public/guides/index.html:372
@@ -14562,7 +14524,7 @@ msgstr "{ph0}가이드{ph1}"
 #: website/public/examples/dino-lab/index.html:515
 #: website/public/faq/index.html:782
 #: website/public/first-investigation/index.html:577
-#: website/public/get-started/index.html:1934
+#: website/public/get-started/index.html:1940
 #: website/public/guides/browser/index.html:550
 #: website/public/guides/ghidra-ida-ai-agent/index.html:463
 #: website/public/guides/index.html:373
@@ -14592,7 +14554,7 @@ msgstr "{ph0}사례{ph1}"
 #: website/public/examples/dino-lab/index.html:517
 #: website/public/faq/index.html:784
 #: website/public/first-investigation/index.html:579
-#: website/public/get-started/index.html:1936
+#: website/public/get-started/index.html:1942
 #: website/public/guides/browser/index.html:552
 #: website/public/guides/ghidra-ida-ai-agent/index.html:465
 #: website/public/guides/index.html:375
@@ -14620,7 +14582,7 @@ msgstr "{ph0}문서{ph1}"
 #: website/public/examples/dino-lab/index.html:521
 #: website/public/faq/index.html:788
 #: website/public/first-investigation/index.html:583
-#: website/public/get-started/index.html:1940
+#: website/public/get-started/index.html:1946
 #: website/public/guides/browser/index.html:556
 #: website/public/guides/ghidra-ida-ai-agent/index.html:469
 #: website/public/guides/index.html:379
@@ -14649,7 +14611,7 @@ msgstr "커뮤니티"
 #: website/public/examples/dino-lab/index.html:525
 #: website/public/faq/index.html:792
 #: website/public/first-investigation/index.html:587
-#: website/public/get-started/index.html:1944
+#: website/public/get-started/index.html:1950
 #: website/public/guides/browser/index.html:560
 #: website/public/guides/ghidra-ida-ai-agent/index.html:473
 #: website/public/guides/index.html:383
@@ -14679,7 +14641,7 @@ msgstr "{ph0}X{ph1}"
 #: website/public/examples/dino-lab/index.html:526
 #: website/public/faq/index.html:793
 #: website/public/first-investigation/index.html:588
-#: website/public/get-started/index.html:1945
+#: website/public/get-started/index.html:1951
 #: website/public/guides/browser/index.html:561
 #: website/public/guides/ghidra-ida-ai-agent/index.html:474
 #: website/public/guides/index.html:384
@@ -14709,7 +14671,7 @@ msgstr "{ph0}기여자{ph1}"
 #: website/public/examples/dino-lab/index.html:530
 #: website/public/faq/index.html:797
 #: website/public/first-investigation/index.html:592
-#: website/public/get-started/index.html:1949
+#: website/public/get-started/index.html:1955
 #: website/public/guides/browser/index.html:565
 #: website/public/guides/ghidra-ida-ai-agent/index.html:478
 #: website/public/guides/index.html:388
@@ -14730,7 +14692,7 @@ msgctxt "shared"
 msgid "{ph0}MIT license{ph1}"
 msgstr "{ph0}MIT 라이선스{ph1}"
 
-#: website/public/get-started/index.html:1761
+#: website/public/get-started/index.html:1767
 msgctxt "page:get-started/index.html"
 msgid ""
 "On macOS or Linux, prepare Node.js first. Review an installer from a release"
@@ -17283,6 +17245,82 @@ msgctxt "page:index.html"
 msgid ""
 "{ph0}{ph1}we've been training something new{ph2} {ph3}learn more{ph4}{ph5}"
 msgstr "{ph0}{ph1}새로운 무언가를 학습시켜 왔습니다{ph2} {ph3}자세히 보기{ph4}{ph5}"
+
+#. {ph0}: <a href="../get-started/">
+#. {ph1}: </a>
+#. {ph2}: <code>ps</code>
+#: website/public/first-investigation/index.html:261
+#, python-brace-format
+msgctxt "page:first-investigation/index.html"
+msgid ""
+"Ask your agent to check the {ph0}setup guide{ph1}. Linux needs {ph2} from "
+"procps. On macOS the first run may need Swift. Windows needs x64 Node.js."
+msgstr ""
+"에이전트에게 {ph0}설정 가이드{ph1}를 확인해 달라고 하세요. Linux에서는 procps의 {ph2}가 필요합니다. "
+"macOS에서는 처음 실행할 때 Swift가 필요할 수 있습니다. Windows에서는 x64용 Node.js가 필요합니다."
+
+#. {ph0}: <code>node -v</code>
+#. {ph1}: <span translate="no">Node.js</span>
+#: website/public/get-started/index.html:316
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"If {ph0} prints v22.23.4+, v24.22.1+ or v26.12.1+, you're ready. For an "
+"older version or a missing command, follow the {ph1} instructions for your "
+"system below."
+msgstr ""
+"{ph0} 결과가 v22.23.4+, v24.22.1+ 또는 v26.12.1+이면 준비가 끝났습니다. 버전이 더 낮거나 명령을 찾을 수 "
+"없으면 아래에서 운영 체제에 맞는 {ph1} 설치 방법을 따르세요."
+
+#. {ph0}: <a href="https://nodejs.org/en/download" >
+#. {ph1}: </a >
+#: website/public/get-started/index.html:371
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
+"24 LTS installer (.pkg){ph1}. Reopen Terminal."
+msgstr ""
+"macOS 12~13.4에서는 Node.js 22(22.23.4+)를 사용하세요. 13.5 이상에서는 {ph0}Node.js 24 LTS"
+" 설치 프로그램(.pkg){ph1}을 실행하세요. 그런 다음 터미널을 다시 여세요."
+
+#. {ph0}: <a
+#. href="https://github.com/morluto/rea/blob/main/docs/reference/supported-
+#. targets.md#host-compatibility" >
+#. {ph1}: </a >
+#: website/public/get-started/index.html:1487
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid "Node.js + npm {ph0}and system tools{ph1}"
+msgstr "Node.js + npm {ph0}및 시스템 도구{ph1}"
+
+#, python-brace-format
+#~ msgctxt "page:first-investigation/index.html"
+#~ msgid ""
+#~ "Use a coding agent such as Claude Code, Codex or Cursor. You’ll need {ph0} "
+#~ "and npm; the {ph1}setup guide lists supported versions{ph2}."
+#~ msgstr ""
+#~ "Claude Code, Codex, Cursor 같은 코딩 에이전트를 사용하세요. {ph0}와 npm이 필요합니다. {ph1}설정 "
+#~ "가이드에 지원 버전이 나와 있습니다{ph2}."
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "If {ph0} prints v22.23.4+, v24.22.1+ or v26.12.1+, you're ready. If it "
+#~ "prints an older version or \"not recognized\" / \"command not found\", "
+#~ "install {ph1} 24 LTS:"
+#~ msgstr ""
+#~ "{ph0}가 v22.23.4+, v24.22.1+ 또는 v26.12.1+를 출력하면 준비가 된 것입니다. 이전 버전이나 ‘인식되지 않음’"
+#~ " / ‘명령을 찾을 수 없음’이 나오면 {ph1} 24 LTS를 설치하세요:"
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "For a first installation, download the {ph0}Node.js 24 LTS macOS installer "
+#~ "(.pkg){ph1}, open it and follow the installer. Then reopen Terminal."
+#~ msgstr ""
+#~ "처음 설치한다면 {ph0}Node.js 24 LTS macOS 설치 프로그램(.pkg){ph1}을 다운로드하고 열어 안내를 따르세요. "
+#~ "그런 다음 터미널을 다시 여세요."
 
 #, python-brace-format
 #~ msgctxt "page:index.html"
