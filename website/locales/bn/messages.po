@@ -18294,19 +18294,6 @@ msgstr ""
 "সংস্করণটি পুরোনো হলে বা কমান্ডটি পাওয়া না গেলে আপনার সিস্টেমে {ph1} ইনস্টল "
 "করতে নিচের নির্দেশনা অনুসরণ করুন।"
 
-#. {ph0}: <a href="https://nodejs.org/en/download" >
-#. {ph1}: </a >
-#: website/public/get-started/index.html:371
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
-"24 LTS installer (.pkg){ph1}. Reopen Terminal."
-msgstr ""
-"macOS 12 থেকে 13.4 পর্যন্ত Node.js 22 (22.23.4+) ব্যবহার করুন। 13.5 বা "
-"পরবর্তী সংস্করণে {ph0}Node.js 24 LTS ইনস্টলার (.pkg){ph1} চালান। তারপর আবার "
-"Terminal খুলুন।"
-
 #. {ph0}: <a
 #. href="https://github.com/morluto/rea/blob/main/docs/reference/supported-
 #. targets.md#host-compatibility" >
@@ -18316,6 +18303,31 @@ msgstr ""
 msgctxt "page:get-started/index.html"
 msgid "Node.js + npm {ph0}and system tools{ph1}"
 msgstr "Node.js + npm {ph0}এবং সিস্টেম টুল{ph1}"
+
+#. {ph0}: <a href="https://nodejs.org/en/download/archive/v22.24.0">
+#. {ph1}: </a>
+#. {ph2}: <a href="https://nodejs.org/en/download">
+#. {ph3}: </a>
+#: website/public/get-started/index.html:371
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"On macOS 12–13.4, use {ph0}Node.js 22{ph1} (22.23.4+). On 13.5+, run "
+"{ph2}the Node.js 24 LTS installer (.pkg){ph3}. Reopen Terminal."
+msgstr ""
+"macOS 12 থেকে 13.4 পর্যন্ত {ph0}Node.js 22{ph1} (22.23.4+) ব্যবহার করুন। "
+"13.5 বা পরবর্তী সংস্করণে {ph2}Node.js 24 LTS ইনস্টলার (.pkg){ph3} চালান। "
+"তারপর আবার Terminal খুলুন।"
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
+#~ "24 LTS installer (.pkg){ph1}. Reopen Terminal."
+#~ msgstr ""
+#~ "macOS 12 থেকে 13.4 পর্যন্ত Node.js 22 (22.23.4+) ব্যবহার করুন। 13.5 বা "
+#~ "পরবর্তী সংস্করণে {ph0}Node.js 24 LTS ইনস্টলার (.pkg){ph1} চালান। তারপর আবার "
+#~ "Terminal খুলুন।"
 
 #, python-brace-format
 #~ msgctxt "page:first-investigation/index.html"

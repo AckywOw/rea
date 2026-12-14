@@ -18560,19 +18560,6 @@ msgstr ""
 "versão for anterior ou o comando não for encontrado, siga as instruções "
 "abaixo para instalar o {ph1} no seu sistema."
 
-#. {ph0}: <a href="https://nodejs.org/en/download" >
-#. {ph1}: </a >
-#: website/public/get-started/index.html:371
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
-"24 LTS installer (.pkg){ph1}. Reopen Terminal."
-msgstr ""
-"No macOS 12 a 13.4, use o Node.js 22 (22.23.4+). A partir do macOS 13.5, "
-"execute o {ph0}instalador do Node.js 24 LTS (.pkg){ph1}. Abra o Terminal "
-"novamente."
-
 #. {ph0}: <a
 #. href="https://github.com/morluto/rea/blob/main/docs/reference/supported-
 #. targets.md#host-compatibility" >
@@ -18582,6 +18569,31 @@ msgstr ""
 msgctxt "page:get-started/index.html"
 msgid "Node.js + npm {ph0}and system tools{ph1}"
 msgstr "Node.js + npm {ph0}e ferramentas do sistema{ph1}"
+
+#. {ph0}: <a href="https://nodejs.org/en/download/archive/v22.24.0">
+#. {ph1}: </a>
+#. {ph2}: <a href="https://nodejs.org/en/download">
+#. {ph3}: </a>
+#: website/public/get-started/index.html:371
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"On macOS 12–13.4, use {ph0}Node.js 22{ph1} (22.23.4+). On 13.5+, run "
+"{ph2}the Node.js 24 LTS installer (.pkg){ph3}. Reopen Terminal."
+msgstr ""
+"No macOS 12 a 13.4, use o {ph0}Node.js 22{ph1} (22.23.4+). A partir do macOS"
+" 13.5, execute o {ph2}instalador do Node.js 24 LTS (.pkg){ph3}. Abra o "
+"Terminal novamente."
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
+#~ "24 LTS installer (.pkg){ph1}. Reopen Terminal."
+#~ msgstr ""
+#~ "No macOS 12 a 13.4, use o Node.js 22 (22.23.4+). A partir do macOS 13.5, "
+#~ "execute o {ph0}instalador do Node.js 24 LTS (.pkg){ph1}. Abra o Terminal "
+#~ "novamente."
 
 #, python-brace-format
 #~ msgctxt "page:first-investigation/index.html"

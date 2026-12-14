@@ -18309,19 +18309,6 @@ msgstr ""
 " است. اگر نسخه قدیمی‌تر است یا فرمان پیدا نشد، طبق راهنمای زیر برای "
 "سیستم‌عامل خود، {ph1} را نصب کنید."
 
-#. {ph0}: <a href="https://nodejs.org/en/download" >
-#. {ph1}: </a >
-#: website/public/get-started/index.html:371
-#, python-brace-format
-msgctxt "page:get-started/index.html"
-msgid ""
-"On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
-"24 LTS installer (.pkg){ph1}. Reopen Terminal."
-msgstr ""
-"در macOS نسخهٔ 12 تا 13.4 از Node.js 22 (22.23.4+) استفاده کنید. در نسخهٔ "
-"13.5 و بالاتر، {ph0}نصب‌کنندهٔ Node.js 24 LTS (.pkg){ph1} را اجرا کنید. سپس "
-"Terminal را دوباره باز کنید."
-
 #. {ph0}: <a
 #. href="https://github.com/morluto/rea/blob/main/docs/reference/supported-
 #. targets.md#host-compatibility" >
@@ -18331,6 +18318,31 @@ msgstr ""
 msgctxt "page:get-started/index.html"
 msgid "Node.js + npm {ph0}and system tools{ph1}"
 msgstr "Node.js + npm {ph0}و ابزارهای سیستم{ph1}"
+
+#. {ph0}: <a href="https://nodejs.org/en/download/archive/v22.24.0">
+#. {ph1}: </a>
+#. {ph2}: <a href="https://nodejs.org/en/download">
+#. {ph3}: </a>
+#: website/public/get-started/index.html:371
+#, python-brace-format
+msgctxt "page:get-started/index.html"
+msgid ""
+"On macOS 12–13.4, use {ph0}Node.js 22{ph1} (22.23.4+). On 13.5+, run "
+"{ph2}the Node.js 24 LTS installer (.pkg){ph3}. Reopen Terminal."
+msgstr ""
+"در macOS نسخهٔ 12 تا 13.4 از {ph0}Node.js 22{ph1} (22.23.4+) استفاده کنید. "
+"در نسخهٔ 13.5 و بالاتر، {ph2}نصب‌کنندهٔ Node.js 24 LTS (.pkg){ph3} را اجرا "
+"کنید. سپس Terminal را دوباره باز کنید."
+
+#, python-brace-format
+#~ msgctxt "page:get-started/index.html"
+#~ msgid ""
+#~ "On macOS 12–13.4, use Node.js 22 (22.23.4+). On 13.5+, run {ph0}the Node.js "
+#~ "24 LTS installer (.pkg){ph1}. Reopen Terminal."
+#~ msgstr ""
+#~ "در macOS نسخهٔ 12 تا 13.4 از Node.js 22 (22.23.4+) استفاده کنید. در نسخهٔ "
+#~ "13.5 و بالاتر، {ph0}نصب‌کنندهٔ Node.js 24 LTS (.pkg){ph1} را اجرا کنید. سپس "
+#~ "Terminal را دوباره باز کنید."
 
 #, python-brace-format
 #~ msgctxt "page:first-investigation/index.html"
